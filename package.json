@@ -1,0 +1,11 @@
+{
+  "name": "wasm-runtime-bench",
+  "description": "Time synchronous WebAssembly exports in measured blocks",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "rmlinas",
+  "type": "module",
+  "exports": "./index.mjs",
+  "files": ["index.mjs", "fixture.mjs", "example.mjs"],
+  "scripts": {"test": "node --test"}
+}
